@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student / Faculty Login | Bahria Campus Store</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="login">
+ <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+
+  <header id="siteHeader">
+  </header>
+  <section>
+    <div class="auth">
+      <h2>Student / Faculty Login</h2>
+      <p class="sub">Sign in with your enrollment number or faculty ID.</p>
+      <div class="msg" id="ulMsg">
+      </div>
+      <label>Enrollment No. / ID No.</label>
+      <input id="ulEnr" placeholder="Student: 01-134221-045 / Faculty ID: F-1234">
+      <label>Password</label>
+      <input id="ulPass" type="password" placeholder="Password">
+      <button class="btn block" onclick="userLogin()">Login</button>
+      <p style="margin-top:14px;font-size:.9rem">New here? <a href="register.html">Create an account</a> · <a href="role.html">Back</a>
+      </p>
+    </div>
+  </section>
+  <footer id="siteFooter">
+  </footer>
+  <div id="modalHost">
+  </div>
+  <script src="js/data.js">
+  </script>
+  <script src="js/app.js">
+  </script>
+</body>
+</html>
